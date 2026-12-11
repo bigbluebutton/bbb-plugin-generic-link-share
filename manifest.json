@@ -3,6 +3,7 @@
   "name": "GenericLinkShare",
   "version": "0.1.2",
   "javascriptEntrypointUrl": "GenericLinkShare.js",
+  "localesBaseUrl": "locales",
   "dataChannels": [
     {
       "name": "urlToGenericLink",
